@@ -5,6 +5,8 @@ perintah: validitas–reliabilitas dan regresi ordinal untuk **survei kepuasan p
 **ANOVA faktorial dua arah** untuk eksperimen rekayasa, dan **peta kendali serta analisis
 kapabilitas** untuk pengendalian mutu produksi.
 
+> **Relevan untuk:** QC/QA dan process improvement di manufaktur, riset pasar dan survei kepuasan pelanggan, serta perancangan eksperimen produk.
+
 [![R](https://img.shields.io/badge/R-4.3.3-276DC3?logo=r&logoColor=white)](https://www.r-project.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![CI](https://github.com/imman20/analisis-survei-dan-eksperimen-r/actions/workflows/ci.yml/badge.svg)](https://github.com/imman20/analisis-survei-dan-eksperimen-r/actions/workflows/ci.yml)
